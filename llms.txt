@@ -4,13 +4,18 @@
 
 ## Sitio oficial
 - [Inicio](https://gemak.dev/): Portal oficial del ecosistema de productos de software de GEMAK.
+- [GitHub oficial](https://github.com/gemak-dev): Organización oficial de ingeniería de GEMAK.
 
 ## Enfoque
 - **Productos propios**: Aplicaciones y herramientas digitales diseñadas para ofrecer valor real desde el primer uso.
 - **Ingeniería moderna**: Arquitecturas rápidas, escalables y seguras.
 - **Ecosistema GEMAK**: `gemak.dev` es el dominio central para todos los proyectos y plataformas de la marca.
 
+## Contacto
+- Información general: `info@gemak.dev`
+- Clientes: `clientes@gemak.dev`
+- Incidencias y seguridad: `incidencias@gemak.dev`
+
 ## Recursos técnicos
 - [Sitemap](https://gemak.dev/sitemap.xml)
 - [Política de seguridad](https://gemak.dev/.well-known/security.txt)
-- [Repositorio oficial](https://github.com/Starling0226/homeGemak)
