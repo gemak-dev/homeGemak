@@ -3,14 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GEMAK — Desarrollo de Software | Próximamente</title>
-  <meta name="description" content="Bienvenido a GEMAK (gemak.dev). Estudio y marca de desarrollo de software. Muy pronto lanzaremos nuestra plataforma oficial y nuestro ecosistema de productos digitales.">
-  <meta name="robots" content="index, follow">
+  <title>GEMAK — Desarrollo de Software y Productos Digitales | gemak.dev</title>
+  <meta name="description" content="GEMAK (gemak.dev) es un estudio y marca de desarrollo de software. Conoce el sitio oficial de nuestro ecosistema de productos digitales y herramientas modernas.">
+  <meta name="application-name" content="GEMAK">
+  <meta name="author" content="GEMAK">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#03050a">
   <meta name="color-scheme" content="dark">
 
   <link rel="canonical" href="https://gemak.dev/">
+  <link rel="alternate" hreflang="es" href="https://gemak.dev/">
+  <link rel="alternate" hreflang="x-default" href="https://gemak.dev/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
@@ -18,19 +26,85 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="GEMAK">
-  <meta property="og:title" content="GEMAK — Desarrollo de Software">
-  <meta property="og:description" content="Bienvenido al hogar oficial de los productos de software de GEMAK. Próximamente disponible en gemak.dev.">
+  <meta property="og:title" content="GEMAK — Desarrollo de Software y Productos Digitales">
+  <meta property="og:description" content="Sitio oficial de GEMAK (gemak.dev). Estudio y ecosistema de productos de software modernos, rápidos y seguros.">
   <meta property="og:url" content="https://gemak.dev/">
   <meta property="og:image" content="https://gemak.dev/assets/og-gemak.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Logo de GEMAK Desarrollo de Software">
+  <meta property="og:image:alt" content="Logo oficial de GEMAK Desarrollo de Software">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GEMAK — Desarrollo de Software">
-  <meta name="twitter:description" content="Bienvenido al hogar oficial de los productos de software de GEMAK. Próximamente disponible en gemak.dev.">
+  <meta name="twitter:title" content="GEMAK — Desarrollo de Software y Productos Digitales">
+  <meta name="twitter:description" content="Sitio oficial de GEMAK (gemak.dev). Estudio y ecosistema de productos de software modernos, rápidos y seguros.">
   <meta name="twitter:image" content="https://gemak.dev/assets/og-gemak.jpg">
+  <meta name="twitter:image:alt" content="Logo oficial de GEMAK Desarrollo de Software">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gemak.dev/#website",
+        "url": "https://gemak.dev/",
+        "name": "GEMAK",
+        "alternateName": ["gemak.dev", "GEMAK Dev", "GEMAK Desarrollo de Software"],
+        "description": "Sitio oficial de GEMAK y su ecosistema de productos de software y herramientas digitales.",
+        "inLanguage": "es",
+        "publisher": {
+          "@id": "https://gemak.dev/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://gemak.dev/#organization",
+        "name": "GEMAK",
+        "alternateName": ["GEMAK Desarrollo de Software", "GEMAK Dev"],
+        "url": "https://gemak.dev/",
+        "description": "Marca y estudio de desarrollo de software enfocado en productos digitales propios, aplicaciones web modernas e ingeniería con altos estándares de seguridad.",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://gemak.dev/#logo",
+          "url": "https://gemak.dev/assets/favicon-512x512.png",
+          "contentUrl": "https://gemak.dev/assets/favicon-512x512.png",
+          "width": 512,
+          "height": 512,
+          "caption": "GEMAK"
+        },
+        "image": {
+          "@id": "https://gemak.dev/#logo"
+        },
+        "sameAs": [
+          "https://github.com/Starling0226/homeGemak"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://gemak.dev/#webpage",
+        "url": "https://gemak.dev/",
+        "name": "GEMAK — Desarrollo de Software y Productos Digitales | gemak.dev",
+        "description": "GEMAK (gemak.dev) es un estudio y marca de desarrollo de software. Conoce el sitio oficial de nuestro ecosistema de productos digitales y herramientas modernas.",
+        "inLanguage": "es",
+        "isPartOf": {
+          "@id": "https://gemak.dev/#website"
+        },
+        "about": {
+          "@id": "https://gemak.dev/#organization"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://gemak.dev/assets/og-gemak.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      }
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
@@ -85,9 +159,11 @@
 
         <div class="brand-lockup">
           <h1 id="brand-heading" class="brand-title">
+            <span class="sr-only">GEMAK — Desarrollo de Software</span>
             <img
               src="/assets/gemak-wordmark.svg"
-              alt="GEMAK"
+              alt=""
+              aria-hidden="true"
               class="wordmark-svg"
               width="640"
               height="96"
