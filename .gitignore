@@ -1,6 +1,20 @@
-.vercel
-.env
-.env.*
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Environment
+.env*
+
+# Superpowers scratch
+.superpowers/
+
+# OS & Logs
 .DS_Store
 Thumbs.db
 *.log

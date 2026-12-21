@@ -1,0 +1,26 @@
+# GEMAK
+
+> GEMAK (https://gemak.dev) es un estudio y marca de desarrollo de software en República Dominicana dedicado a diseñar y construir sistemas digitales a la medida para empresas, emprendedores y particulares con altos estándares de ingeniería, rendimiento y seguridad.
+
+## Secciones del sitio oficial
+- [Inicio](https://gemak.dev/): Presentación oficial de GEMAK y acceso rápido al catálogo de soluciones a medida.
+- [Nosotros](https://gemak.dev/nosotros): Historia, enfoque de ingeniería, Misión, Visión y Valores de GEMAK.
+- [Catálogo de Sistemas](https://gemak.dev/sistemas): Soluciones de software construidas a la medida para negocios y proyectos personales.
+- [Contacto](https://gemak.dev/contacto): Canales directos por WhatsApp y correo corporativo en República Dominicana.
+
+## Soluciones a medida
+- [Gestión Empresarial (ERP, Inventario y Facturación)](https://gemak.dev/sistemas/gestion-empresarial-erp)
+- [Sistema de Reservas, Citas y Agenda Online](https://gemak.dev/sistemas/reservas-y-citas)
+- [Portal de Clientes y CRM Comercial](https://gemak.dev/sistemas/portal-clientes-crm)
+- [Control y Seguimiento Operativo (Logística, Flotas y Equipos)](https://gemak.dev/sistemas/control-operativo-logistica)
+- [Plataformas Web Corporativas y E-Commerce a Medida](https://gemak.dev/sistemas/plataformas-web-ecommerce)
+- [Automatización de Procesos e Integraciones con IA](https://gemak.dev/sistemas/automatizacion-integraciones-ia)
+
+## Contacto oficial
+- WhatsApp: +1 (809) 965-5507 (https://wa.me/18099655507)
+- Correo operativo: administracion@gemak.dev
+- GitHub oficial: https://github.com/gemak-dev
+
+## Recursos técnicos
+- [Sitemap](https://gemak.dev/sitemap.xml)
+- [Política de seguridad](https://gemak.dev/.well-known/security.txt)
