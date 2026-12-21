@@ -1,0 +1,21 @@
+{
+  "name": "GEMAK — Desarrollo de Software",
+  "short_name": "GEMAK",
+  "description": "Sitio oficial de GEMAK y su ecosistema de productos de software.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#03050a",
+  "theme_color": "#03050a",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 96" width="640" height="96" role="img" aria-label="GEMAK">
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2f6fc"/>
+      <stop offset="38%" stop-color="#c3cedd"/>
+      <stop offset="68%" stop-color="#7c8ca3"/>
+      <stop offset="100%" stop-color="#dde6f2"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38c6ff"/>
+      <stop offset="55%" stop-color="#1a75ff"/>
+      <stop offset="100%" stop-color="#0047e0"/>
+    </linearGradient>
+  </defs>
+  <!-- G -->
+  <path fill="url(#chrome)" d="M56 12 H118 V27 H58 C42 27 32 35 32 48 C32 61 42 69 58 69 H101 V56 H69 V43 H118 V84 H56 C30 84 14 69 14 48 C14 27 30 12 56 12 Z"/>
+  <!-- E -->
+  <path fill="url(#chrome)" d="M150 12 H234 V27 H168 V41 H224 V55 H168 V69 H234 V84 H150 Z"/>
+  <!-- M -->
+  <path fill="url(#chrome)" d="M266 12 H286 L326 52 L366 12 H386 V84 H368 V36 L326 77 L284 36 V84 H266 Z"/>
+  <!-- A -->
+  <path fill="url(#chrome)" d="M466 12 H486 L532 84 H511 L476 29 L441 84 H420 Z"/>
+  <polygon fill="url(#accentBlue)" points="476,54 494,84 458,84"/>
+  <!-- K -->
+  <path fill="url(#chrome)" d="M558 12 H576 V43 L614 12 H637 L594 48 L639 84 H615 L576 52 V84 H558 Z"/>
+</svg>
