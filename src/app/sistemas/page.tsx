@@ -4,22 +4,14 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { SystemCatalogClient } from "@/components/SystemCatalogClient";
 import { SITE_CONFIG } from "@/data/site";
-import { breadcrumbJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Catálogo de Sistemas a Medida",
   description:
     "Explora las soluciones de software a la medida que diseñamos en GEMAK para empresas, emprendedores y particulares en República Dominicana: ERP, reservas, CRM, logística, e-commerce y automatización con IA.",
-  alternates: {
-    canonical: `${SITE_CONFIG.url}/sistemas`,
-  },
-  openGraph: {
-    title: "Catálogo de Sistemas a Medida | GEMAK",
-    description:
-      "Soluciones digitales diseñadas y construidas a la medida en República Dominicana.",
-    url: `${SITE_CONFIG.url}/sistemas`,
-  },
-};
+  path: "/sistemas",
+});
 
 export default function SistemasPage() {
   const breadcrumbs = breadcrumbJsonLd([

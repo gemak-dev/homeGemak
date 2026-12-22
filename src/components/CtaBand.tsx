@@ -27,7 +27,7 @@ export function CtaBand({
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-bright/15 blur-3xl"
+          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand/20 blur-3xl"
         />
 
         <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
@@ -48,7 +48,7 @@ export function CtaBand({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-bright px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#0950ba] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               Escribir por WhatsApp

@@ -1,5 +1,74 @@
+import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/data/site";
 import type { SystemSolution } from "@/data/systems";
+
+interface PageMetadataInput {
+  title: string;
+  description: string;
+  path: string;
+  absoluteTitle?: boolean;
+  imageAlt?: string;
+}
+
+export function buildPageMetadata({
+  title,
+  description,
+  path,
+  absoluteTitle = false,
+  imageAlt = "GEMAK Desarrollo de Software",
+}: PageMetadataInput): Metadata {
+  const normalizedPath = path === "/" ? "/" : path.replace(/\/+$/, "");
+  const canonicalUrl = `${SITE_CONFIG.url}${normalizedPath}`;
+  const socialTitle = absoluteTitle
+    ? title
+    : `${title} | ${SITE_CONFIG.brandName}`;
+
+  return {
+    title: absoluteTitle ? { absolute: title } : title,
+    description,
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        "es-DO": canonicalUrl,
+        es: canonicalUrl,
+        "x-default": canonicalUrl,
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: SITE_CONFIG.locale,
+      siteName: SITE_CONFIG.brandName,
+      url: canonicalUrl,
+      title: socialTitle,
+      description,
+      images: [
+        {
+          url: "/assets/og-gemak.jpg",
+          width: 1200,
+          height: 630,
+          alt: imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: socialTitle,
+      description,
+      images: ["/assets/og-gemak.jpg"],
+    },
+  };
+}
 
 export function organizationJsonLd() {
   return {

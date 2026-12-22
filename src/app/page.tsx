@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -17,6 +18,14 @@ import {
 } from "@/data/site";
 import { SYSTEMS } from "@/data/systems";
 import { buildWhatsAppUrl } from "@/lib/contact";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "GEMAK — Desarrollo de Software a Medida | República Dominicana",
+  description: SITE_CONFIG.description,
+  path: "/",
+  absoluteTitle: true,
+});
 
 const GUARANTEES = [
   {

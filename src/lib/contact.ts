@@ -11,15 +11,14 @@ export function buildMailtoUrl(
   body?: string,
   email: string = SITE_CONFIG.primaryEmail,
 ): string {
-  const params = new URLSearchParams();
+  const parts: string[] = [];
   if (subject.trim()) {
-    params.set("subject", subject.trim());
+    parts.push(`subject=${encodeURIComponent(subject.trim())}`);
   }
   if (body?.trim()) {
-    params.set("body", body.trim());
+    parts.push(`body=${encodeURIComponent(body.trim())}`);
   }
-  const query = params.toString();
-  return query ? `mailto:${email}?${query}` : `mailto:${email}`;
+  return parts.length > 0 ? `mailto:${email}?${parts.join("&")}` : `mailto:${email}`;
 }
 
 export function getActiveEmails(): DepartmentEmail[] {

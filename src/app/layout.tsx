@@ -37,25 +37,6 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_CONFIG.brandName, url: SITE_CONFIG.url }],
   creator: SITE_CONFIG.brandName,
   publisher: SITE_CONFIG.brandName,
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
-  alternates: {
-    canonical: `${SITE_CONFIG.url}/`,
-    languages: {
-      "es-DO": `${SITE_CONFIG.url}/`,
-      es: `${SITE_CONFIG.url}/`,
-      "x-default": `${SITE_CONFIG.url}/`,
-    },
-  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "48x48" },

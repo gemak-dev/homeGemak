@@ -53,7 +53,10 @@ export function SystemCard({
       </div>
 
       <h3 className="mt-5 text-lg font-bold tracking-tight text-ink transition-colors group-hover:text-brand">
-        <Link href={`/sistemas/${system.slug}`} className="focus:outline-none">
+        <Link
+          href={`/sistemas/${system.slug}`}
+          className="rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+        >
           {system.shortTitle}
         </Link>
       </h3>

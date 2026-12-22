@@ -26,7 +26,11 @@ import {
   type SystemIconKey,
 } from "@/data/systems";
 import { buildMailtoUrl, buildWhatsAppUrl } from "@/lib/contact";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo";
+import {
+  breadcrumbJsonLd,
+  buildPageMetadata,
+  serviceJsonLd,
+} from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -58,30 +62,13 @@ export async function generateMetadata({
     };
   }
 
-  const canonicalUrl = `${SITE_CONFIG.url}/sistemas/${system.slug}`;
-
-  return {
-    title: { absolute: system.seoTitle },
+  return buildPageMetadata({
+    title: system.seoTitle,
     description: system.seoDescription,
-    alternates: {
-      canonical: canonicalUrl,
-    },
-    openGraph: {
-      title: system.seoTitle,
-      description: system.seoDescription,
-      url: canonicalUrl,
-      type: "website",
-      locale: SITE_CONFIG.locale,
-      images: [
-        {
-          url: "/assets/og-gemak.jpg",
-          width: 1200,
-          height: 630,
-          alt: system.name,
-        },
-      ],
-    },
-  };
+    path: `/sistemas/${system.slug}`,
+    absoluteTitle: true,
+    imageAlt: system.name,
+  });
 }
 
 export default async function SystemDetailPage({

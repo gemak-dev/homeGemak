@@ -9,22 +9,14 @@ import {
   TECHNICAL_CAPABILITIES,
   WORK_PROCESS,
 } from "@/data/site";
-import { breadcrumbJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Nosotros — Misión, Visión y Valores",
   description:
     "Conoce a GEMAK, estudio de desarrollo de software a medida en República Dominicana para empresas, emprendedores y particulares. Descubre nuestra misión, visión y valores.",
-  alternates: {
-    canonical: `${SITE_CONFIG.url}/nosotros`,
-  },
-  openGraph: {
-    title: "Nosotros — Misión, Visión y Valores | GEMAK",
-    description:
-      "Estudio de desarrollo de software a medida en República Dominicana. Conoce nuestra filosofía, misión, visión y valores.",
-    url: `${SITE_CONFIG.url}/nosotros`,
-  },
-};
+  path: "/nosotros",
+});
 
 export default function NosotrosPage() {
   const breadcrumbs = breadcrumbJsonLd([

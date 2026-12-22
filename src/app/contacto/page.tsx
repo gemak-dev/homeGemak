@@ -16,22 +16,14 @@ import {
   buildWhatsAppUrl,
   getActiveEmails,
 } from "@/lib/contact";
-import { breadcrumbJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contacto",
   description:
     "Contacta directamente a GEMAK en República Dominicana por WhatsApp (+1 809-965-5507) o correo (administracion@gemak.dev) para cotizar tu sistema a medida, agendar una demo o resolver consultas.",
-  alternates: {
-    canonical: `${SITE_CONFIG.url}/contacto`,
-  },
-  openGraph: {
-    title: "Contacto | GEMAK",
-    description:
-      "Canales directos por WhatsApp y correo para cotizar sistemas a la medida en República Dominicana.",
-    url: `${SITE_CONFIG.url}/contacto`,
-  },
-};
+  path: "/contacto",
+});
 
 const WHATSAPP_INTENTS = [
   {
