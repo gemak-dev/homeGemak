@@ -11,7 +11,7 @@ interface CtaBandProps {
 
 export function CtaBand({
   title = "¿Tienes una idea o proyecto en mente?",
-  description = "No importa si eres una empresa consolidada, un emprendedor o un particular con una necesidad específica. Cuéntanos qué quieres construir y lo diseñamos a tu medida.",
+  description = "Trabajamos tanto con empresas consolidadas como con emprendedores y particulares. Cuéntanos qué quieres construir y te proponemos la mejor ruta para hacerlo realidad.",
   whatsappMessage = SITE_CONFIG.defaultWhatsAppMessage,
   emailSubject = "Consulta sobre desarrollo de sistema a medida",
 }: CtaBandProps) {
@@ -20,22 +20,10 @@ export function CtaBand({
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-      <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-obsidian px-6 py-12 text-white shadow-xl sm:px-12 sm:py-16">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-brand-cyan/70 to-transparent"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand/20 blur-3xl"
-        />
-
-        <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+      <div className="rounded-2xl border border-slate-800 bg-obsidian px-6 py-12 text-white shadow-lg sm:px-12 sm:py-14">
+        <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-medium tracking-[0.2em] text-brand-cyan uppercase">
-              Hablemos de tu proyecto
-            </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
               {title}
             </h2>
             <p className="mt-3 text-base leading-relaxed text-slate-300">

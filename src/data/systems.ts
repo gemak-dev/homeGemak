@@ -12,7 +12,7 @@ export type SystemIconKey =
   | "users"
   | "truck"
   | "globe"
-  | "sparkles";
+  | "workflow";
 
 export interface SystemSolution {
   slug: string;
@@ -55,33 +55,33 @@ export const SYSTEMS: SystemSolution[] = [
     tagline:
       "Centraliza inventario, ventas, compras y administración en un solo sistema adaptado a tu forma de trabajar.",
     summary:
-      "Control en tiempo real de existencias, facturación, cuentas y reportes gerenciales sin depender de hojas de cálculo dispersas.",
+      "Control en tiempo real de existencias, facturación, cuentas y reportes sin depender de hojas de cálculo dispersas.",
     problemSolved:
-      "Muchos negocios y emprendimientos pierden horas cuadrando inventario en Excel, duplicando facturas o sin saber exactamente cuánto venden y qué tienen disponible en cada momento. Diseñamos un ERP a tu medida con solo los módulos que realmente usas.",
+      "Muchos negocios y emprendimientos pierden horas cuadrando inventario en Excel, duplicando facturas o sin saber con certeza cuánto venden y qué tienen disponible. Diseñamos un ERP a tu medida con los módulos que realmente usas.",
     idealFor: [
       "Comercios, ferreterías, distribuidoras y tiendas con inventario activo",
-      "Emprendedores que quieren profesionalizar sus ventas, compras y control de stock",
+      "Emprendedores que quieren ordenar sus ventas, compras y control de stock",
       "Empresas con varias sucursales, almacenes o roles de usuario diferenciados",
-      "Negocios que buscan reportes claros diarios sin pagar licencias rígidas",
+      "Negocios que buscan reportes diarios claros sin pagar licencias rígidas",
     ],
     modules: [
       "Control de inventario en tiempo real con alertas de stock mínimo",
       "Facturación, cotizaciones, comprobantes y registro de pagos",
-      "Gestión de compras, proveedores y cuentas por pagar/cobrar",
-      "Roles y permisos granulares (administrador, vendedor, almacén)",
-      "Panel de reportes gerenciales y exportación a Excel/PDF",
+      "Gestión de compras, proveedores y cuentas por pagar o cobrar",
+      "Roles y permisos por usuario (administrador, vendedor, almacén)",
+      "Panel de reportes gerenciales con exportación a Excel y PDF",
       "Historial auditable de movimientos y cierres de caja",
     ],
     benefits: [
-      "Elimina errores manuales de inventario y diferencias en caja",
-      "Visibilidad inmediata de ventas, márgenes y productos más rentables",
-      "Adaptado exactamente a tus flujos internos sin funciones innecesarias",
-      "Escalable para agregar nuevas sucursales o módulos cuando crezcas",
+      "Reduce errores manuales de inventario y diferencias en caja",
+      "Visibilidad diaria de ventas, márgenes y productos con mayor rotación",
+      "Adaptado exactamente a tu operación, sin módulos que estorben",
+      "Preparado para sumar nuevas sucursales o funciones cuando crezcas",
     ],
     architectureHighlights: [
       "Acceso seguro vía web desde oficina o celular",
-      "Respaldos automáticos y control de auditoría por usuario",
-      "Preparado para integraciones con impresoras térmicas o APIs externas",
+      "Respaldos automáticos y registro de actividad por usuario",
+      "Preparado para integrarse con impresoras térmicas o APIs externas",
     ],
     whatsappPrompt:
       "Hola GEMAK, me interesa cotizar o agendar una demo para: Gestión Empresarial (ERP, Inventario y Facturación).",
@@ -104,30 +104,30 @@ export const SYSTEMS: SystemSolution[] = [
     summary:
       "Agenda digital automatizada por servicio, profesional o sucursal, pensada tanto para independientes como para centros completos.",
     problemSolved:
-      "Coordinar citas manualmente por mensajes sueltos genera choques de horario, olvidos y clientes perdidos fuera de horario laboral. Creamos tu propia plataforma de reservas con tu marca y reglas de disponibilidad.",
+      "Coordinar citas manualmente por mensajes sueltos genera choques de horario, olvidos y clientes perdidos fuera de horario laboral. Creamos tu propia plataforma de reservas con tu marca y tus reglas de disponibilidad.",
     idealFor: [
       "Profesionales independientes (médicos, odontólogos, abogados, asesores, entrenadores)",
       "Salones de belleza, barberías, spas y centros estéticos",
-      "Clínicas, consultorios y centros con múltiples especialistas o cabinas",
+      "Clínicas, consultorios y centros con varios especialistas o cabinas",
       "Negocios de alquiler de espacios, canchas, estudios o eventos",
     ],
     modules: [
       "Calendario de disponibilidad en tiempo real por servicio o especialista",
-      "Reserva rápida desde móvil sin obligar al cliente a descargar apps",
+      "Reserva rápida desde el celular sin obligar al cliente a instalar aplicaciones",
       "Confirmaciones y recordatorios automáticos por correo o WhatsApp",
-      "Reprogramación y cancelación controlada según tus políticas",
+      "Reprogramación y cancelación según tus políticas de tiempo",
       "Ficha e historial de visitas de cada cliente",
-      "Panel administrativo con ocupación diaria y métricas de asistencia",
+      "Panel administrativo con ocupación diaria y control de asistencia",
     ],
     benefits: [
-      "Recibe citas incluso de noche o fines de semana sin atender manualmente",
-      "Reduce cancelaciones de último minuto gracias a recordatorios automáticos",
-      "Proyecta una experiencia moderna y ordenada bajo tu propio dominio",
+      "Recibe citas de noche o fines de semana sin responder manualmente",
+      "Reduce ausencias de último minuto gracias a los recordatorios automáticos",
+      "Ofrece una experiencia ordenada bajo tu propio dominio y marca",
       "Ahorra horas semanales en coordinación por chat o teléfono",
     ],
     architectureHighlights: [
-      "Bloqueo atómico de horarios para evitar reservas duplicadas",
-      "Interfaz ultrarrápida optimizada para teléfonos móviles",
+      "Bloqueo de horarios para evitar reservas duplicadas",
+      "Interfaz ligera pensada primero para teléfonos móviles",
       "Configurable por zona horaria, sucursales y duración de servicios",
     ],
     whatsappPrompt:
@@ -151,30 +151,30 @@ export const SYSTEMS: SystemSolution[] = [
     summary:
       "Embudo de ventas claro, historial completo de cada cliente, cotizaciones y portal privado para consultar estados o documentos.",
     problemSolved:
-      "Cuando el seguimiento de clientes vive en chats individuales o cuadernos, se pierden oportunidades de venta y el cliente no tiene visibilidad de su servicio. Centralizamos todo el ciclo comercial y postventa.",
+      "Cuando el seguimiento de clientes vive en chats individuales o cuadernos, se pierden oportunidades de venta y el cliente no tiene claridad sobre su servicio. Centralizamos el ciclo comercial y la atención postventa.",
     idealFor: [
       "Equipos de ventas, agencias, inmobiliarias y empresas de servicios",
-      "Emprendedores y consultores que gestionan múltiples clientes y propuestas",
-      "Empresas que desean ofrecer un portal privado de documentos, pagos o tickets",
-      "Negocios que necesitan medir conversión comercial sin CRMs complejos",
+      "Emprendedores y consultores que gestionan varios clientes y propuestas",
+      "Empresas que quieren ofrecer un portal privado de documentos, pagos o tickets",
+      "Negocios que necesitan medir cierre de ventas sin CRMs sobrecargados",
     ],
     modules: [
-      "Pipeline visual de oportunidades y etapas de seguimiento comercial",
+      "Tablero visual de oportunidades y etapas de seguimiento comercial",
       "Directorio unificado de clientes con notas, archivos e historial",
       "Generación y seguimiento de cotizaciones o propuestas en PDF",
-      "Portal privado de clientes para ver avances, facturas o solicitudes",
+      "Portal privado de clientes para revisar avances, facturas o solicitudes",
       "Sistema de tickets o incidencias con estados y responsables",
-      "Recordatorios de seguimiento y reportes de cierre por periodo",
+      "Recordatorios de seguimiento y reportes de ventas por periodo",
     ],
     benefits: [
-      "Ningún prospecto o cliente se queda sin respuesta ni seguimiento",
-      "Mejora la experiencia del cliente con transparencia en tiempo real",
-      "Centraliza la memoria comercial de tu negocio en un lugar seguro",
-      "Interfaz limpia que tu equipo adopta en minutos sin curvas complejas",
+      "Evita que un prospecto o cliente quede sin respuesta ni seguimiento",
+      "Mejora la experiencia del cliente con acceso claro a su información",
+      "Resguarda la cartera y el historial comercial de tu negocio en un solo sitio",
+      "Interfaz directa que tu equipo aprende a usar en minutos",
     ],
     architectureHighlights: [
       "Separación estricta de permisos entre equipo interno y clientes",
-      "Búsqueda instantánea y filtros por estado, etiqueta o asesor",
+      "Búsqueda rápida y filtros por estado, etiqueta o asesor",
       "Integrable con correo corporativo y accesos directos de WhatsApp",
     ],
     whatsappPrompt:
@@ -194,20 +194,20 @@ export const SYSTEMS: SystemSolution[] = [
     icon: "truck",
     featured: true,
     tagline:
-      "Supervisa órdenes de trabajo, entregas, rutas y equipos en campo con visibilidad clara en tiempo real.",
+      "Supervisa órdenes de trabajo, entregas, rutas y equipos en campo con visibilidad en tiempo real.",
     summary:
       "Seguimiento paso a paso de operaciones, asignaciones, evidencias fotográficas y métricas de cumplimiento desde cualquier dispositivo.",
     problemSolved:
-      "Coordinar técnicos, mensajeros, entregas o flotillas por llamadas y grupos de chat dificulta saber qué se completó, qué se retrasó y dónde están los cuellos de botella. Construimos tu centro de control operativo.",
+      "Coordinar técnicos, mensajeros, entregas o flotillas por llamadas y grupos de chat dificulta saber qué se completó, qué se retrasó y dónde están los cuellos de botella. Construimos tu panel de control operativo.",
     idealFor: [
       "Empresas de mensajería, distribución, transporte y logística local",
       "Equipos de soporte técnico, mantenimiento, instalaciones o servicios en campo",
       "Negocios con entregas programadas que requieren confirmación y evidencia",
-      "Operaciones que necesitan tableros de estado en tiempo real para supervisores",
+      "Operaciones que necesitan visibilidad en tiempo real para supervisores",
     ],
     modules: [
       "Creación y asignación de órdenes de trabajo o rutas de entrega",
-      "Actualización de estados en campo desde celular (en camino, entregado, incidencia)",
+      "Actualización de estados desde el celular (en camino, entregado, incidencia)",
       "Carga de evidencia fotográfica, firmas digitales o notas de cierre",
       "Control de unidades, vehículos, mantenimientos o equipos asignados",
       "Enlace de seguimiento de estado para clientes o supervisores",
@@ -216,13 +216,13 @@ export const SYSTEMS: SystemSolution[] = [
     benefits: [
       "Visibilidad inmediata del estado de cada entrega u orden de servicio",
       "Respaldo verificable con evidencia digital en cada cierre",
-      "Menos llamadas de seguimiento y coordinación mucho más ágil",
-      "Datos confiables para optimizar tiempos, rutas y costos operativos",
+      "Menos llamadas de seguimiento y coordinación más ágil en calle",
+      "Datos claros para optimizar tiempos, rutas y costos operativos",
     ],
     architectureHighlights: [
-      "Experiencia mobile-first pensada para personal en calle o planta",
+      "Diseñado para operar cómodamente desde teléfonos en calle o planta",
       "Registro cronológico exacto de cada cambio de estado",
-      "Escalable para integrarse con mapas, alertas o sistemas ERP",
+      "Preparado para integrarse con mapas, alertas o sistemas ERP",
     ],
     whatsappPrompt:
       "Hola GEMAK, me interesa cotizar o agendar una demo para: Control y Seguimiento Operativo (Logística, Flotas y Equipos).",
@@ -241,35 +241,35 @@ export const SYSTEMS: SystemSolution[] = [
     icon: "globe",
     featured: true,
     tagline:
-      "Sitios rápidos, elegantes y tiendas online diseñadas desde cero para convertir visitas en clientes.",
+      "Sitios rápidos, claros y tiendas online diseñadas desde cero para convertir visitas en clientes.",
     summary:
-      "Presencia digital de alto nivel, catálogos interactivos y comercio electrónico adaptado a tus productos, envíos y pagos.",
+      "Presencia digital sólida, catálogos interactivos y comercio electrónico adaptado a tus productos, envíos y cobros.",
     problemSolved:
-      "Las plantillas genéricas lentas no transmiten confianza ni se adaptan bien a cómo vendes realmente. Construimos plataformas web rápidas, optimizadas para Google y pensadas para marcas personales, emprendimientos y empresas.",
+      "Las plantillas genéricas lentas no transmiten confianza ni se adaptan bien a cómo vendes realmente. Construimos plataformas web rápidas, bien posicionadas en Google y pensadas para marcas personales, emprendimientos y empresas.",
     idealFor: [
       "Empresas que buscan una web corporativa seria, veloz y bien posicionada en Google",
       "Emprendedores y marcas que desean lanzar su catálogo o tienda online propia",
-      "Profesionales independientes que necesitan una web personal de alto impacto",
+      "Profesionales independientes que necesitan una web personal clara y confiable",
       "Negocios que quieren recibir pedidos por carrito web o directo a WhatsApp",
     ],
     modules: [
       "Diseño visual a medida alineado a la identidad de tu marca",
       "Catálogo administrable con categorías, variantes, fotos y buscador",
       "Flujo de pedidos online o cotización rápida integrada con WhatsApp",
-      "Optimización SEO técnica (velocidad, sitemap, datos estructurados)",
+      "SEO técnico bien configurado (velocidad, sitemap y datos estructurados)",
       "Integración con pasarelas de pago locales o internacionales según necesidad",
-      "Panel de gestión de pedidos, clientes y contenido sin complicaciones",
+      "Panel simple para gestionar pedidos, clientes y contenido",
     ],
     benefits: [
-      "Primera impresión profesional que eleva la percepción de tu marca",
-      "Velocidad de carga sobresaliente en móviles y mejor posicionamiento en Google",
-      "Sin limitaciones de plantillas rígidas ni costos inflados por plugins",
-      "Propiedad total del diseño y evolución continua junto a tu negocio",
+      "Primera impresión profesional que respalda el valor de tu marca",
+      "Carga rápida en móviles y mejor base para posicionar en Google",
+      "Sin limitaciones de plantillas rígidas ni exceso de plugins pesados",
+      "Propiedad total del proyecto y libertad para evolucionarlo con el tiempo",
     ],
     architectureHighlights: [
       "Despliegue en red Edge global con HTTPS y cabeceras de seguridad estrictas",
-      "Optimización de Core Web Vitals y SEO estructurado desde el primer día",
-      "Diseño 100% responsivo para móvil, tablet y escritorio",
+      "Buenas prácticas de rendimiento y SEO estructurado desde el inicio",
+      "Diseño responsivo adaptado a móvil, tablet y escritorio",
     ],
     whatsappPrompt:
       "Hola GEMAK, me interesa cotizar o agendar una demo para: Plataformas Web Corporativas y E-Commerce a Medida.",
@@ -285,38 +285,38 @@ export const SYSTEMS: SystemSolution[] = [
     category: "Automatización e IA",
     deliveryType: "a-medida",
     status: "disponible",
-    icon: "sparkles",
+    icon: "workflow",
     featured: true,
     tagline:
       "Conecta tus herramientas, elimina tareas repetitivas y aplica inteligencia artificial práctica a tu operación.",
     summary:
-      "Flujos automáticos entre sistemas, asistentes inteligentes para atención o consulta interna y procesamiento automático de datos.",
+      "Flujos automáticos entre sistemas, asistentes para atención o consulta interna y procesamiento automático de datos.",
     problemSolved:
-      "Copiar datos manualmente entre plataformas, responder las mismas preguntas una y otra vez o revisar documentos a mano consume tiempo valioso. Automatizamos esas tareas con flujos confiables e IA aplicada con criterio.",
+      "Copiar datos a mano entre plataformas, responder las mismas preguntas cada día o revisar documentos uno por uno consume tiempo valioso. Automatizamos esas tareas con flujos confiables e inteligencia artificial aplicada a casos concretos.",
     idealFor: [
       "Negocios y personas que pierden horas en tareas administrativas repetitivas",
-      "Empresas con varias herramientas que no se comunican entre sí",
-      "Equipos que quieren asistentes con IA entrenados con sus propios documentos o catálogo",
+      "Empresas con varias herramientas que hoy no se comunican entre sí",
+      "Equipos que quieren asistentes entrenados con sus propios documentos o catálogo",
       "Proyectos que buscan extraer datos de facturas, formularios o reportes automáticamente",
     ],
     modules: [
       "Integración vía API y webhooks entre tus sistemas actuales",
       "Automatización de reportes, notificaciones y sincronización de datos",
-      "Asistentes conversacionales con IA para atención inicial o soporte interno",
+      "Asistentes conversacionales con IA para atención inicial o consulta interna",
       "Extracción y clasificación automática de documentos, PDFs o correos",
       "Flujos de aprobación y alertas automáticas por correo o mensajería",
-      "Monitoreo de ejecuciones con registro de errores y control humano",
+      "Registro de ejecuciones con monitoreo de errores y supervisión humana",
     ],
     benefits: [
-      "Ahorra horas semanales en trabajo operativo manual y repetitivo",
-      "Reduce errores humanos al sincronizar información automáticamente",
-      "Respuestas más rápidas para tus clientes y mejor organización interna",
-      "Implementación práctica enfocada en retorno real, sin humo ni complejidad innecesaria",
+      "Ahorra horas semanales en trabajo operativo repetitivo",
+      "Disminuye errores manuales al sincronizar datos automáticamente",
+      "Respuestas más ágiles para tus clientes y mejor orden interno",
+      "Implementación práctica enfocada en resultados medibles para tu operación",
     ],
     architectureHighlights: [
       "Controles de privacidad y manejo seguro de credenciales y datos",
-      "Flujos resilientes con reintentos y trazabilidad clara",
-      "Integrable con modelos modernos de IA y servicios cloud existentes",
+      "Flujos con reintentos y trazabilidad clara de cada tarea",
+      "Integrable con modelos modernos de IA y servicios en la nube",
     ],
     whatsappPrompt:
       "Hola GEMAK, me interesa cotizar o agendar una demo para: Automatización de Procesos e Integraciones con IA.",

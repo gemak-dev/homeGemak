@@ -29,7 +29,7 @@ const WHATSAPP_INTENTS = [
   {
     label: "Cotizar un sistema o idea personal a medida",
     description:
-      "Cuéntanos qué quieres construir —para tu empresa, emprendimiento o proyecto particular.",
+      "Cuéntanos qué quieres construir para tu empresa, emprendimiento o proyecto particular.",
     message:
       "Hola GEMAK, quiero cotizar el desarrollo de un sistema a medida.",
   },
@@ -60,7 +60,7 @@ export default function ContactoPage() {
       <JsonLd data={breadcrumbs} />
 
       {/* Header */}
-      <section className="border-b border-border-subtle bg-gradient-to-b from-slate-50 to-white py-16 md:py-20">
+      <section className="border-b border-border-subtle bg-white py-16 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Ruta de navegación"
@@ -74,16 +74,14 @@ export default function ContactoPage() {
           </nav>
 
           <div className="max-w-3xl">
-            <p className="font-mono text-xs font-semibold tracking-[0.2em] text-brand uppercase">
-              Canales directos
-            </p>
+            <p className="text-sm font-semibold text-brand">Canales directos</p>
             <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
               Hablemos directamente sobre tu proyecto
             </h1>
             <p className="mt-5 text-base leading-relaxed text-slate-body sm:text-lg">
-              Sin formularios eternos ni respuestas automáticas. Escríbenos
-              directamente por WhatsApp o correo corporativo y te respondemos
-              con claridad sobre alcance, opciones y siguientes pasos.
+              Sin formularios eternos ni respuestas automáticas. Escríbenos por
+              WhatsApp o correo corporativo y te respondemos con claridad sobre
+              alcance, opciones y siguientes pasos.
             </p>
           </div>
         </div>
@@ -93,23 +91,23 @@ export default function ContactoPage() {
       <section className="bg-surface/60 py-16">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           {/* WhatsApp primary card */}
-          <div className="rounded-3xl border border-slate-800 bg-obsidian p-7 text-white shadow-xl sm:p-9 lg:col-span-7">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 font-mono text-xs text-brand-cyan">
-                <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                RESPUESTA MÁS RÁPIDA
-              </div>
-              <span className="font-mono text-xs text-slate-400">
+          <div className="rounded-2xl border border-slate-800 bg-obsidian p-7 text-white shadow-lg sm:p-9 lg:col-span-7">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4">
+              <span className="inline-flex items-center gap-2 text-sm font-semibold text-brand-cyan">
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                WhatsApp directo
+              </span>
+              <span className="font-mono text-xs text-slate-300">
                 {SITE_CONFIG.whatsappDisplay}
               </span>
             </div>
 
             <h2 className="mt-5 text-2xl font-bold tracking-tight text-white">
-              WhatsApp directo de GEMAK
+              Inicia una conversación por WhatsApp
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-300">
-              Elige el motivo que mejor describe lo que necesitas para iniciar
-              la conversación con un mensaje listo:
+              Elige el motivo que mejor describe lo que necesitas para abrir el
+              chat con un mensaje listo:
             </p>
 
             <div className="mt-6 space-y-3">
@@ -119,7 +117,7 @@ export default function ContactoPage() {
                   href={buildWhatsAppUrl(intent.message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 transition-colors hover:border-brand-bright/60 hover:bg-slate-900"
+                  className="group flex items-center justify-between gap-4 rounded-xl border border-slate-800 bg-slate-900/70 p-4 transition-colors hover:border-slate-600 hover:bg-slate-900"
                 >
                   <div>
                     <p className="text-sm font-semibold text-white group-hover:text-brand-cyan">
@@ -143,18 +141,16 @@ export default function ContactoPage() {
             {activeEmails.map((mailbox) => (
               <div
                 key={mailbox.id}
-                className="rounded-3xl border border-border-subtle bg-white p-7 shadow-2xs"
+                className="rounded-2xl border border-border-subtle bg-white p-7"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-brand">
-                  <Mail className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h2 className="mt-4 text-lg font-bold text-ink">
+                <Mail className="h-5 w-5 text-brand" aria-hidden="true" />
+                <h2 className="mt-3 text-lg font-bold text-ink">
                   {mailbox.label}
                 </h2>
                 <p className="mt-1.5 text-sm leading-relaxed text-slate-body">
                   {mailbox.description}
                 </p>
-                <p className="mt-4 rounded-xl border border-border-subtle bg-surface px-4 py-3 font-mono text-sm font-semibold text-ink">
+                <p className="mt-4 rounded-lg border border-border-subtle bg-surface px-4 py-3 font-mono text-sm font-semibold text-ink">
                   {mailbox.address}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2.5">
@@ -164,7 +160,7 @@ export default function ContactoPage() {
                       undefined,
                       mailbox.address,
                     )}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-brand px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-bright"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-brand px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#0950ba]"
                   >
                     <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                     Enviar correo
@@ -174,7 +170,7 @@ export default function ContactoPage() {
               </div>
             ))}
 
-            <div className="rounded-3xl border border-border-subtle bg-white p-7 shadow-2xs">
+            <div className="rounded-2xl border border-border-subtle bg-white p-7">
               <h2 className="text-lg font-bold text-ink">
                 Cobertura, horario y presencia oficial
               </h2>
@@ -212,7 +208,7 @@ export default function ContactoPage() {
 
               {SITE_CONFIG.socials.length > 0 && (
                 <div className="mt-5 border-t border-slate-100 pt-5">
-                  <p className="font-mono text-[0.7rem] font-semibold tracking-wider text-slate-muted uppercase">
+                  <p className="text-xs font-semibold text-slate-muted">
                     Canales oficiales
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -222,7 +218,7 @@ export default function ContactoPage() {
                         href={social.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-border-subtle bg-surface px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-blue-200 hover:text-brand"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-border-subtle bg-surface px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-slate-300 hover:text-brand"
                       >
                         {social.name} ({social.handle})
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

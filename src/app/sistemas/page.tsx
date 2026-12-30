@@ -23,7 +23,7 @@ export default function SistemasPage() {
     <main>
       <JsonLd data={breadcrumbs} />
 
-      <section className="border-b border-border-subtle bg-gradient-to-b from-slate-50 to-white py-16 md:py-20">
+      <section className="border-b border-border-subtle bg-white py-16 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Ruta de navegación"
@@ -37,7 +37,7 @@ export default function SistemasPage() {
           </nav>
 
           <div className="max-w-3xl">
-            <p className="font-mono text-xs font-semibold tracking-[0.2em] text-brand uppercase">
+            <p className="text-sm font-semibold text-brand">
               Catálogo de soluciones
             </p>
             <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
@@ -47,11 +47,10 @@ export default function SistemasPage() {
               Todas las soluciones de este catálogo se diseñan y desarrollan{" "}
               <strong className="font-semibold text-ink">
                 a la medida de cada cliente
-              </strong>{" "}
-              —tanto para empresas y comercios como para emprendedores o
-              proyectos particulares. Selecciona cualquiera para ver sus módulos
-              personalizables, beneficios y cómo podemos adaptarla a lo que
-              necesitas.
+              </strong>
+              , tanto para empresas y comercios como para emprendedores o
+              proyectos personales. Selecciona cualquiera para conocer sus
+              módulos, beneficios y cómo podemos adaptarla a lo que necesitas.
             </p>
           </div>
         </div>
@@ -65,7 +64,7 @@ export default function SistemasPage() {
 
       <CtaBand
         title="¿Tienes otra idea o necesitas un sistema diferente?"
-        description="No hace falta ser una gran empresa ni encajar en una categoría fija. Si eres un particular o negocio con un proyecto distinto, cuéntanos tu idea por WhatsApp o correo y lo diseñamos desde cero."
+        description="No hace falta ser una gran empresa ni encajar en una categoría fija. Si tienes un proyecto distinto en mente, cuéntanos tu idea por WhatsApp o correo y lo diseñamos desde cero."
         whatsappMessage="Hola GEMAK, tengo una idea para un sistema personalizado fuera del catálogo y me gustaría cotizarla."
         emailSubject="Consulta de proyecto de software personalizado"
       />

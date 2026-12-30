@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import {
   ArrowLeft,
   Calendar,
+  Check,
   CheckCircle2,
   Cpu,
   Globe,
@@ -11,9 +12,9 @@ import {
   Mail,
   MessageCircle,
   ShieldCheck,
-  Sparkles,
   Truck,
   Users,
+  Workflow,
 } from "lucide-react";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
@@ -40,7 +41,7 @@ const ICONS: Record<SystemIconKey, typeof Layers> = {
   users: Users,
   truck: Truck,
   globe: Globe,
-  sparkles: Sparkles,
+  workflow: Workflow,
 };
 
 export function generateStaticParams() {
@@ -100,7 +101,10 @@ export default async function SystemDetailPage({
     breadcrumbJsonLd([
       { name: "Inicio", url: `${SITE_CONFIG.url}/` },
       { name: "Sistemas", url: `${SITE_CONFIG.url}/sistemas` },
-      { name: system.shortTitle, url: `${SITE_CONFIG.url}/sistemas/${system.slug}` },
+      {
+        name: system.shortTitle,
+        url: `${SITE_CONFIG.url}/sistemas/${system.slug}`,
+      },
     ]),
   ];
 
@@ -109,7 +113,7 @@ export default async function SystemDetailPage({
       <JsonLd data={structuredData} />
 
       {/* Hero */}
-      <section className="border-b border-border-subtle bg-gradient-to-b from-slate-50 to-white py-14 md:py-20">
+      <section className="border-b border-border-subtle bg-white py-14 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Ruta de navegación"
@@ -126,19 +130,14 @@ export default async function SystemDetailPage({
             <span className="font-medium text-ink">{system.shortTitle}</span>
           </nav>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-obsidian text-brand-cyan">
-              <Icon className="h-5 w-5" aria-hidden="true" />
-            </div>
-            <span className="rounded-full bg-slate-100 px-3 py-1 font-mono text-xs font-medium text-slate-body">
-              {system.category}
-            </span>
-            <span className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 font-mono text-xs font-semibold text-brand">
-              {deliveryLabel}
-            </span>
+          <div className="flex flex-wrap items-center gap-2 text-sm font-medium text-slate-muted">
+            <Icon className="h-4 w-4 text-brand" aria-hidden="true" />
+            <span>{system.category}</span>
+            <span aria-hidden="true">·</span>
+            <span className="text-brand">{deliveryLabel}</span>
           </div>
 
-          <h1 className="mt-5 max-w-4xl text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
+          <h1 className="mt-4 max-w-4xl text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">
             {system.name}
           </h1>
 
@@ -151,14 +150,14 @@ export default async function SystemDetailPage({
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#0950ba] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              Solicitar cotización / demo por WhatsApp
+              Solicitar cotización o demo por WhatsApp
             </a>
             <a
               href={mailtoHref}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-border-subtle bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-blue-200 hover:bg-slate-50"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-border-subtle bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-slate-300 hover:bg-slate-50"
             >
               <Mail className="h-4 w-4 text-brand" aria-hidden="true" />
               Consultar por correo
@@ -168,11 +167,11 @@ export default async function SystemDetailPage({
       </section>
 
       {/* Problem + Ideal For */}
-      <section className="bg-white py-16">
+      <section className="bg-surface/50 py-16">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <p className="font-mono text-xs font-semibold tracking-[0.2em] text-brand uppercase">
-              El desafío que resuelve
+            <p className="text-sm font-semibold text-brand">
+              El problema que resuelve
             </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-ink">
               Diseñado para tu operación real, sin funciones de relleno
@@ -180,7 +179,7 @@ export default async function SystemDetailPage({
             <p className="mt-4 text-base leading-relaxed text-slate-body">
               {system.problemSolved}
             </p>
-            <p className="mt-4 rounded-xl border border-blue-100 bg-blue-50/60 p-4 text-sm text-slate-body">
+            <p className="mt-5 border-l-2 border-brand pl-4 text-sm text-slate-body">
               <strong className="font-semibold text-ink">
                 100% personalizable:
               </strong>{" "}
@@ -190,7 +189,7 @@ export default async function SystemDetailPage({
             </p>
           </div>
 
-          <div className="rounded-2xl border border-border-subtle bg-surface/70 p-7 lg:col-span-6">
+          <div className="rounded-xl border border-border-subtle bg-white p-7 lg:col-span-6">
             <h2 className="text-lg font-bold text-ink">
               ¿Para quién es ideal esta solución?
             </h2>
@@ -214,10 +213,10 @@ export default async function SystemDetailPage({
       </section>
 
       {/* Customizable Modules */}
-      <section className="border-y border-border-subtle bg-surface/60 py-16">
+      <section className="border-y border-border-subtle bg-white py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold tracking-[0.2em] text-brand uppercase">
+            <p className="text-sm font-semibold text-brand">
               Alcance personalizable
             </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
@@ -226,15 +225,16 @@ export default async function SystemDetailPage({
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {system.modules.map((mod, index) => (
+            {system.modules.map((mod) => (
               <div
                 key={mod}
-                className="rounded-2xl border border-border-subtle bg-white p-5 shadow-2xs"
+                className="flex items-start gap-3 rounded-xl border border-border-subtle bg-surface/50 p-5"
               >
-                <span className="font-mono text-xs font-bold text-brand">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <p className="mt-2 text-sm font-medium leading-relaxed text-ink">
+                <Check
+                  className="mt-0.5 h-4 w-4 shrink-0 text-brand"
+                  aria-hidden="true"
+                />
+                <p className="text-sm font-medium leading-relaxed text-ink">
                   {mod}
                 </p>
               </div>
@@ -244,9 +244,9 @@ export default async function SystemDetailPage({
       </section>
 
       {/* Benefits + Architecture */}
-      <section className="bg-white py-16">
+      <section className="bg-surface/50 py-16">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <div className="rounded-2xl border border-border-subtle bg-surface/50 p-7">
+          <div className="rounded-xl border border-border-subtle bg-white p-7">
             <div className="flex items-center gap-2.5">
               <ShieldCheck
                 className="h-5 w-5 text-brand"
@@ -269,7 +269,7 @@ export default async function SystemDetailPage({
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-slate-800 bg-obsidian p-7 text-white">
+          <div className="rounded-xl border border-slate-800 bg-obsidian p-7 text-white">
             <div className="flex items-center gap-2.5">
               <Cpu className="h-5 w-5 text-brand-cyan" aria-hidden="true" />
               <h2 className="text-lg font-bold text-white">
@@ -292,12 +292,12 @@ export default async function SystemDetailPage({
       </section>
 
       {/* Related systems */}
-      <section className="border-t border-border-subtle bg-surface/60 py-16">
+      <section className="border-t border-border-subtle bg-white py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
-              <p className="font-mono text-xs font-semibold tracking-[0.2em] text-brand uppercase">
-                Explora más opciones
+              <p className="text-sm font-semibold text-brand">
+                Más soluciones
               </p>
               <h2 className="mt-1 text-2xl font-bold tracking-tight text-ink">
                 Otras soluciones relacionadas
@@ -305,7 +305,7 @@ export default async function SystemDetailPage({
             </div>
             <Link
               href="/sistemas"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand-bright"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-[#0950ba]"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Volver al catálogo completo

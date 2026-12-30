@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MessageCircle, ShieldCheck } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { SITE_CONFIG } from "@/data/site";
 import { SYSTEMS } from "@/data/systems";
@@ -21,17 +21,10 @@ export function Footer() {
               {SITE_CONFIG.country}. Creamos sistemas claros, rápidos y seguros
               para personas, emprendedores y empresas.
             </p>
-            <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-slate-800 bg-slate-900/70 px-3 py-1 font-mono text-[0.7rem] tracking-wider text-slate-400">
-              <ShieldCheck
-                className="h-3.5 w-3.5 text-brand-cyan"
-                aria-hidden="true"
-              />
-              HTTPS · GEMAK.DEV
-            </div>
           </div>
 
           <div className="lg:col-span-2">
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-slate-400 uppercase">
+            <h2 className="text-xs font-semibold tracking-wide text-slate-200">
               Navegación
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -68,7 +61,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-3">
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-slate-400 uppercase">
+            <h2 className="text-xs font-semibold tracking-wide text-slate-200">
               Soluciones a medida
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -86,7 +79,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-3">
-            <h2 className="font-mono text-xs font-semibold tracking-widest text-slate-400 uppercase">
+            <h2 className="text-xs font-semibold tracking-wide text-slate-200">
               Contacto directo
             </h2>
             <ul className="mt-4 space-y-3 text-sm">
@@ -95,7 +88,7 @@ export function Footer() {
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-slate-200 transition-colors hover:text-brand-cyan"
+                  className="inline-flex items-center gap-2 font-mono text-xs text-slate-200 transition-colors hover:text-brand-cyan"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{SITE_CONFIG.whatsappDisplay}</span>
@@ -104,7 +97,7 @@ export function Footer() {
               <li>
                 <a
                   href={mailtoHref}
-                  className="inline-flex items-center gap-2 text-slate-200 transition-colors hover:text-brand-cyan"
+                  className="inline-flex items-center gap-2 font-mono text-xs text-slate-200 transition-colors hover:text-brand-cyan"
                 >
                   <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{SITE_CONFIG.primaryEmail}</span>
@@ -134,13 +127,13 @@ export function Footer() {
           <div className="flex items-center gap-5">
             <a
               href="/.well-known/security.txt"
-              className="transition-colors hover:text-slate-300"
+              className="transition-colors hover:text-slate-200"
             >
               Seguridad (security.txt)
             </a>
             <a
               href="/sitemap.xml"
-              className="transition-colors hover:text-slate-300"
+              className="transition-colors hover:text-slate-200"
             >
               Sitemap
             </a>

@@ -32,7 +32,7 @@ export const SITE_CONFIG = {
   country: "República Dominicana",
   countryCode: "DO",
   locale: "es_DO",
-  hours: "Lunes a Viernes, 9:00 a.m. – 6:00 p.m. (AST / UTC-4)",
+  hours: "Lunes a Viernes, 9:00 a.m. a 6:00 p.m. (AST / UTC-4)",
   coverage:
     "Atención en República Dominicana y modalidad remota para proyectos en cualquier ciudad.",
   whatsappNumber: "18099655507",
@@ -88,43 +88,43 @@ export const SITE_CONFIG = {
 
 export const MISSION_VISION_VALUES = {
   aboutLead:
-    "GEMAK es un estudio de desarrollo de software en República Dominicana dedicado a diseñar y construir sistemas digitales a la medida para empresas, emprendedores y personas con una necesidad o idea concreta.",
+    "GEMAK es un estudio de desarrollo de software en República Dominicana dedicado a diseñar y construir sistemas a la medida para empresas, emprendedores y personas con una necesidad o idea concreta.",
   aboutBody:
-    "Combinamos ingeniería moderna, seguridad desde el diseño y un trato cercano para convertir cualquier proyecto —desde una herramienta personal o un negocio independiente hasta una plataforma empresarial— en software claro, rápido y confiable.",
+    "Combinamos ingeniería moderna, seguridad desde el diseño y un trato directo para convertir cualquier proyecto, desde una herramienta personal o un negocio independiente hasta una plataforma empresarial, en software claro, rápido y confiable.",
   mission:
-    "Acercar el desarrollo de software a la medida a personas, emprendedores y empresas, construyendo sistemas seguros, intuitivos y diseñados con altos estándares de ingeniería para resolver necesidades reales e impulsar cada proyecto.",
+    "Acercar el desarrollo de software a la medida a personas, emprendedores y empresas, construyendo sistemas seguros, intuitivos y bien hechos para resolver necesidades reales y acompañar el crecimiento de cada proyecto.",
   vision:
-    "Consolidarnos como un referente de ingeniería de software y ecosistema de productos digitales en República Dominicana y Latinoamérica, reconocidos por nuestra calidad técnica, cercanía y capacidad para transformar ideas y operaciones en plataformas confiables.",
+    "Consolidarnos como un referente de ingeniería de software y productos digitales en República Dominicana y Latinoamérica, reconocidos por la calidad técnica, la cercanía y la confiabilidad de cada sistema que entregamos.",
   values: [
     {
-      number: "01",
+      number: "1",
       title: "Precisión técnica",
       description:
-        "Cada sistema se diseña para ser rápido, mantenible y confiable en producción desde el primer lanzamiento.",
+        "Cada sistema se diseña para ser rápido, mantenible y estable en producción desde el primer día.",
     },
     {
-      number: "02",
-      title: "Seguridad desde el diseño",
+      number: "2",
+      title: "Seguridad desde la base",
       description:
-        "Protegemos los datos, los accesos y la continuidad operativa como base de la arquitectura, nunca como un añadido final.",
+        "Protegemos los datos, los accesos y la continuidad del servicio como parte central de la arquitectura, nunca como un añadido tardío.",
     },
     {
-      number: "03",
+      number: "3",
       title: "Claridad y honestidad",
       description:
-        "Comunicamos alcances, tiempos y soluciones reales con un lenguaje directo, sin promesas vacías ni sorpresas.",
+        "Hablamos claro sobre alcances, tiempos y soluciones reales, sin promesas infladas ni letra pequeña.",
     },
     {
-      number: "04",
-      title: "Enfoque en valor real",
+      number: "4",
+      title: "Valor práctico",
       description:
-        "Sin importar si eres un particular con una idea o una empresa consolidada, construimos herramientas útiles desde el primer día.",
+        "Ya sea para un proyecto personal o para una empresa consolidada, priorizamos funciones útiles que resuelvan problemas reales.",
     },
     {
-      number: "05",
-      title: "Evolución continua",
+      number: "5",
+      title: "Acompañamiento continuo",
       description:
-        "Acompañamos a cada cliente después de la entrega y mejoramos constantemente nuestras prácticas y tecnologías.",
+        "Seguimos disponibles después del lanzamiento para dar soporte, mejorar funciones y adaptar el sistema cuando el proyecto crece.",
     },
   ] as ValuePillar[],
 } as const;
@@ -134,25 +134,25 @@ export const WORK_PROCESS: ProcessStep[] = [
     number: "01",
     title: "Diagnóstico y alcance",
     description:
-      "Escuchamos tu idea o proceso actual, definimos objetivos claros y aterrizamos exactamente qué necesita tu sistema.",
+      "Escuchamos tu idea o proceso actual, definimos objetivos claros y acordamos exactamente qué necesita tu sistema.",
   },
   {
     number: "02",
     title: "Diseño y arquitectura",
     description:
-      "Planificamos la experiencia de usuario, el modelo de datos y las medidas de seguridad antes de escribir código.",
+      "Definimos pantallas, estructura de datos y medidas de seguridad antes de empezar a programar.",
   },
   {
     number: "03",
-    title: "Desarrollo iterativo",
+    title: "Desarrollo por entregas",
     description:
-      "Construimos por entregas verificables para que revises avances reales, pruebes flujos y ajustes detalles a tiempo.",
+      "Trabajamos con avances verificables para que pruebes el sistema en proceso y podamos ajustar detalles a tiempo.",
   },
   {
     number: "04",
-    title: "Despliegue y soporte",
+    title: "Publicación y soporte",
     description:
-      "Publicamos tu sistema en producción con buenas prácticas de rendimiento, capacitación práctica y acompañamiento continuo.",
+      "Ponemos tu plataforma en producción con buen rendimiento, te enseñamos a usarla y te acompañamos en la operación.",
   },
 ];
 
@@ -160,21 +160,21 @@ export const TECHNICAL_CAPABILITIES = [
   {
     title: "Aplicaciones web y plataformas a medida",
     description:
-      "Interfaces rápidas, responsivas y claras pensadas para usarse cómodamente desde computadora, tablet o celular.",
+      "Interfaces rápidas y cómodas de usar desde computadora, tablet o celular.",
   },
   {
-    title: "Arquitectura en la nube y alto rendimiento",
+    title: "Arquitectura en la nube y rendimiento",
     description:
-      "Infraestructura moderna, respaldos ordenados y tiempos de carga mínimos para crecer sin rehacer todo desde cero.",
+      "Infraestructura moderna, respaldos ordenados y tiempos de carga bajos para crecer sin rehacer el proyecto.",
   },
   {
     title: "Seguridad y control de accesos",
     description:
-      "Autenticación robusta, roles por usuario, cifrado HTTPS estricto y protección de información sensible.",
+      "Autenticación segura, permisos por rol, cifrado HTTPS estricto y resguardo de información sensible.",
   },
   {
-    title: "Integraciones y automatización inteligente",
+    title: "Integraciones y automatización",
     description:
-      "Conexión con APIs externas, mensajería, facturación, reportes automáticos y asistentes con inteligencia artificial.",
+      "Conexión con APIs externas, correo, mensajería, reportes automáticos y herramientas de inteligencia artificial.",
   },
 ] as const;

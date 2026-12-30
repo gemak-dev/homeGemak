@@ -10,7 +10,7 @@ export function BrandLogo({ variant = "light" }: BrandLogoProps) {
   return (
     <Link
       href="/"
-      className="group inline-flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded-lg"
+      className="group inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
       aria-label="GEMAK — Ir al inicio"
     >
       <img
@@ -30,7 +30,7 @@ export function BrandLogo({ variant = "light" }: BrandLogoProps) {
           GEMAK
         </span>
         <span
-          className={`mt-0.5 font-mono text-[0.6rem] tracking-[0.2em] uppercase ${
+          className={`mt-0.5 text-[0.6rem] font-semibold tracking-[0.2em] uppercase ${
             isDark ? "text-slate-400" : "text-slate-muted"
           }`}
         >
