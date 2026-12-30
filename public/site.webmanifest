@@ -1,17 +1,22 @@
 {
   "name": "GEMAK — Desarrollo de Software",
   "short_name": "GEMAK",
-  "description": "Sitio oficial de GEMAK (gemak.dev) y su ecosistema de productos de software.",
-  "lang": "es",
+  "description": "Estudio de desarrollo de software a la medida en República Dominicana para empresas, emprendedores y particulares.",
+  "lang": "es-DO",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#03050a",
-  "theme_color": "#03050a",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/assets/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
     },
     {
       "src": "/assets/favicon-48x48.png",

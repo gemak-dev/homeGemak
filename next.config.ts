@@ -78,7 +78,8 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/(favicon\\.ico|assets/favicon-.*\\.png|assets/favicon\\.svg)",
+        source:
+          "/(favicon\\.ico|assets/favicon-.*\\.png|assets/favicon\\.svg|assets/apple-touch-icon\\.png)",
         headers: [
           {
             key: "Cross-Origin-Resource-Policy",

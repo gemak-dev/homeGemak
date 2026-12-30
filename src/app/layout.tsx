@@ -38,15 +38,18 @@ export const metadata: Metadata = {
   creator: SITE_CONFIG.brandName,
   publisher: SITE_CONFIG.brandName,
   icons: {
+    shortcut: "/favicon.ico",
     icon: [
-      { url: "/favicon.ico", sizes: "48x48" },
-      { url: "/assets/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/assets/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/assets/favicon-16x16.png", type: "image/png", sizes: "16x16" },
       { url: "/assets/favicon-48x48.png", type: "image/png", sizes: "48x48" },
       {
         url: "/assets/favicon-192x192.png",
         type: "image/png",
         sizes: "192x192",
       },
+      { url: "/assets/favicon.svg", type: "image/svg+xml" },
     ],
     apple: [
       {
